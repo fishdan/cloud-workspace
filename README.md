@@ -1,3 +1,11 @@
+# RETIRED — 2 December 2026
+
+This project is finished. The AWS resources it created were deleted through [fishdan-terraform PR #102](https://github.com/fishdan/fishdan-terraform/pull/102) (spec 085).
+
+Do not run `terraform plan` or `terraform apply` in this repository. There is no remote backend, and an apply would recreate the retired cloud-desktop instance and its volumes. Please delete any local `terraform.tfstate` for this project.
+
+---
+
 # AWS Cloud Desktop
 
 Terraform for per-engineer Ubuntu developer workstations on AWS.
